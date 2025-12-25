@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookings | Zeina's Nails</title>
+    <meta name="description" content="View your appointments and messages with Zeina's Nails in Tripoli.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .my-bookings-hero {
+            height: 50vh;
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(162, 103, 105, 0.9), rgba(212, 175, 185, 0.9)), url('https://images.unsplash.com/photo-1604654894610-df63bc536371?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .no-data {
+            text-align: center;
+            padding: 60px 20px;
+            color: #666;
+        }
+        
+        .no-data i {
+            font-size: 60px;
+            color: var(--secondary);
+            margin-bottom: 20px;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Social Media Buttons -->
+    <div class="social-media-fixed">
+        <a href="https://wa.me/96181425729?text=Hi%20Zeina!%20I'd%20like%20to%20book%20a%20nail%20appointment%20or%20ask%20about%20your%20services."
+            target="_blank" class="social-media-btn whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+            <span class="social-tooltip">Book via WhatsApp</span>
+        </a>
+        <a href="https://instagram.com/nailsbyzeinah" target="_blank" class="social-media-btn instagram-btn">
+            <i class="fab fa-instagram"></i>
+            <span class="social-tooltip">Follow on Instagram</span>
+        </a>
+    </div>
+
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <div class="quote" id="quote">"Your nails are the jewels of your hands"</div>
+        <label class="toggle-switch">
+            <input type="checkbox" id="languageToggle">
+            <span class="toggle-slider"></span>
+        </label>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-spa"></i>
+                    <div class="logo-text">
+                        Zeina's Nails
+                        <span class="logo-sub">PREMIUM NAIL ARTISTRY</span>
+                    </div>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="booking.html">Book Now</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="booking.html" class="booking-nav-btn">Book Now</a></li>
+                    <li><a href="mybookings.html" class="my-bookings-nav active">My Bookings</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="my-bookings-hero">
+        <div class="hero-content">
+            <h1>My Bookings & Messages</h1>
+            <p>View your submitted appointments and contact messages</p>
+        </div>
+    </section>
+
+    <!-- My Bookings Content -->
+    <section class="section">
+        <div class="container">
+            <!-- Appointments Section -->
+            <div style="margin-bottom: 60px;">
+                <div class="admin-controls" style="justify-content: space-between;">
+                    <h2>My Appointments</h2>
+                    <button class="btn" id="refreshAppointments">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                </div>
+                
+                <div class="admin-table">
+                    <table id="appointmentsTable">
+                        <thead>
+                            <tr>
+                                <th>Service</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Status</th>
+                                <th>Notes</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="appointmentsBody">
+                            <!-- Appointments will be loaded here -->
+                        </tbody>
+                    </table>
+                </div>
+                <div style="text-align: center; margin-top: 15px; color: #666;">
+                    <p><i class="fas fa-calendar-check"></i> Total Appointments: <span id="totalAppointments">0</span></p>
+                </div>
+                
+                <!-- WhatsApp Booking Button -->
+                <div style="text-align: center; margin-top: 30px;">
+                    <a href="https://wa.me/96181425729?text=Hi%20Zeina!%20I'd%20like%20to%20book%20another%20appointment." 
+                       target="_blank" 
+                       class="btn" 
+                       style="background: #7a4572; color: white;">
+                        <i class="fab fa-whatsapp"></i> Book Another Appointment via WhatsApp
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Contact Messages Section -->
+            <div>
+                <div class="admin-controls" style="justify-content: space-between;">
+                    <h2>My Messages</h2>
+                    <button class="btn" id="refreshMessages">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                </div>
+                
+                <div class="admin-table">
+                    <table id="messagesTable">
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>Message</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="messagesBody">
+                            <!-- Messages will be loaded here -->
+                        </tbody>
+                    </table>
+                </div>
+                <div style="text-align: center; margin-top: 15px; color: #666;">
+                    <p><i class="fas fa-envelope"></i> Total Messages: <span id="totalMessages">0</span></p>
+                </div>
+                
+                <!-- WhatsApp Contact Button -->
+                <div style="text-align: center; margin-top: 30px;">
+                    <a href="https://wa.me/96181425729?text=Hi%20Zeina!%20I%20have%20another%20question." 
+                       target="_blank" 
+                       class="btn" 
+                       style="background: #492c45; color: white;">
+                        <i class="fab fa-whatsapp"></i> Send Another Message via WhatsApp
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Clear All Data Button -->
+            <div style="text-align: center; margin-top: 50px; padding-top: 30px; border-top: 1px solid var(--primary);">
+                <button class="btn" id="clearAllData" style="background: #dc3545; color: white;">
+                    <i class="fas fa-trash"></i> Clear All My Data
+                </button>
+                <p style="color: #666; font-size: 14px; margin-top: 10px;">
+                    This will remove all your bookings and messages from this device only
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Zeina's Nails</h3>
+                    <p>Premium nail artistry with a focus on elegance, creativity, and client satisfaction. Based in
+                        Tripoli, Lebanon.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/nailsbyzeinah" target="_blank" class="social-link"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-link"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://pinterest.com" target="_blank" class="social-link"><i
+                                class="fab fa-pinterest-p"></i></a>
+                        <a href="https://tiktok.com" target="_blank" class="social-link"><i
+                                class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="mybookings.html">My Bookings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Beddawi Mountain,
+                            Tripoli</li>
+                        <li><i class="fas fa-phone-alt" style="margin-right: 10px;"></i> +961 81 425 729</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> Alyzeinah@gmail.com</li>
+                        <li><i class="fab fa-instagram" style="margin-right: 10px;"></i> @nailsbyzeinah</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="currentYear"></span> Zeina's Nails. All Rights Reserved. | Designed with <i
+                        class="fas fa-heart" style="color: var(--accent);"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-icon">
+                <i class="fas fa-check"></i>
+            </div>
+            <h2>Thank You!</h2>
+            <p>Your request has been submitted successfully.</p>
+            <button class="btn" style="margin-top: 20px;" id="modalOk">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

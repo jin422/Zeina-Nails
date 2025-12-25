@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Zeina | Premium Nail Artist in Tripoli</title>
+    <meta name="description" content="Contact Zeina's Nails in Tripoli, Lebanon. Book appointments, ask questions, or get directions to our studio.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Social Media Buttons -->
+    <div class="social-media-fixed">
+        <a href="https://wa.me/96181425729?text=Hi%20Zeina!%20I'd%20like%20to%20book%20a%20nail%20appointment%20or%20ask%20about%20your%20services."
+            target="_blank" class="social-media-btn whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+            <span class="social-tooltip">Book via WhatsApp</span>
+        </a>
+        <a href="https://instagram.com/nailsbyzeinah" target="_blank" class="social-media-btn instagram-btn">
+            <i class="fab fa-instagram"></i>
+            <span class="social-tooltip">Follow on Instagram</span>
+        </a>
+    </div>
+
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <div class="quote" id="quote">"Your nails are the jewels of your hands"</div>
+        <label class="toggle-switch">
+            <input type="checkbox" id="languageToggle">
+            <span class="toggle-slider"></span>
+        </label>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-spa"></i>
+                    <div class="logo-text">
+                        Zeina's Nails
+                        <span class="logo-sub">PREMIUM NAIL ARTISTRY</span>
+                    </div>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="booking.html">Book Now</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="booking.html" class="booking-nav-btn">Book Now</a></li>
+                    <li><a href="mybookings.html" class="my-bookings-nav">My Bookings</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-content">
+            <h1>Get In Touch</h1>
+            <p>Have questions or ready to book? Reach out to me today</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Information</h2>
+                <p>Choose your preferred way to get in touch</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Location</h3>
+                            <p>Beddawi Mountain, near Farah Patisserie<br>Tripoli, Lebanon</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Phone</h3>
+                            <p>+961 81 425 729</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Email</h3>
+                            <p>Alyzeinah@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Instagram</h3>
+                            <p>@nailsbyzeinah</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" class="form-control" placeholder="Your Name"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" class="form-control" placeholder="Your Email"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" class="form-control" placeholder="Subject"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" class="form-control" rows="5" placeholder="Your Message"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+
+                    <!-- WhatsApp Contact Option -->
+                    <div style="text-align: center; margin-top: 40px; padding-top: 30px; border-top: 1px solid var(--primary);">
+                        <p style="color: var(--dark); margin-bottom: 20px; font-size: 18px;">
+                            <i class="fab fa-whatsapp" style="color: #ca71d4; margin-right: 10px;"></i>
+                            Get faster response on WhatsApp
+                        </p>
+                        <a href="https://wa.me/96181425729?text=Hi%20Zeina!%20I%20have%20a%20question%20about%20your%20nail%20services."
+                           target="_blank" 
+                           class="btn" 
+                           style="background: #ab50ac95; color: white; font-size: 18px; padding: 15px 40px; margin-top: 10px;">
+                            <i class="fab fa-whatsapp" style="margin-right: 10px;"></i> Chat on WhatsApp
+                        </a>
+                        <p style="color: #666; margin-top: 15px; font-size: 14px;">
+                            Typically respond within minutes
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <section class="section" style="background: var(--primary); padding: 80px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Location</h2>
+                <p>Find us in Tripoli, Lebanon</p>
+            </div>
+            <div style="width: 100%; height: 400px; background: #eee; display: flex; align-items: center; justify-content: center; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow);">
+                <div style="text-align: center; padding: 40px;">
+                    <i class="fas fa-map-marker-alt" style="font-size: 60px; color: var(--accent); margin-bottom: 20px;"></i>
+                    <h3 style="color: var(--dark); margin-bottom: 15px;">Beddawi Mountain, Tripoli</h3>
+                    <p style="color: #666; max-width: 600px; margin: 0 auto;">
+                        Located in Beddawi Mountain area, near Farah Patisserie. Easy to find with ample parking available.
+                    </p>
+                    <p style="color: var(--accent); margin-top: 20px; font-weight: 600;">
+                        <i class="fas fa-car" style="margin-right: 10px;"></i> Free parking available
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Zeina's Nails</h3>
+                    <p>Premium nail artistry with a focus on elegance, creativity, and client satisfaction. Based in
+                        Tripoli, Lebanon.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/nailsbyzeinah" target="_blank" class="social-link"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-link"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://pinterest.com" target="_blank" class="social-link"><i
+                                class="fab fa-pinterest-p"></i></a>
+                        <a href="https://tiktok.com" target="_blank" class="social-link"><i
+                                class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="mybookings.html">My Bookings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Beddawi Mountain,
+                            Tripoli</li>
+                        <li><i class="fas fa-phone-alt" style="margin-right: 10px;"></i> +961 81 425 729</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> Alyzeinah@gmail.com</li>
+                        <li><i class="fab fa-instagram" style="margin-right: 10px;"></i> @nailsbyzeinah</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="currentYear"></span> Zeina's Nails. All Rights Reserved. | Designed with <i
+                        class="fas fa-heart" style="color: var(--accent);"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-icon">
+                <i class="fas fa-check"></i>
+            </div>
+            <h2>Thank You!</h2>
+            <p>Your message has been sent successfully.</p>
+            <p>I will get back to you as soon as possible.</p>
+            <button class="btn" style="margin-top: 20px;" id="modalOk">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

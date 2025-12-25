@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Zeina's Nails</title>
+    <meta name="description" content="Book your nail appointment with Zeina in Tripoli. Choose from gel manicures, spa pedicures, and custom nail art.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Social Media Buttons -->
+    <div class="social-media-fixed">
+        <a href="https://wa.me/96181425729?text=Hi%20Zeina!%20I'd%20like%20to%20book%20a%20nail%20appointment%20or%20ask%20about%20your%20services."
+            target="_blank" class="social-media-btn whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+            <span class="social-tooltip">Book via WhatsApp</span>
+        </a>
+        <a href="https://instagram.com/nailsbyzeinah" target="_blank" class="social-media-btn instagram-btn">
+            <i class="fab fa-instagram"></i>
+            <span class="social-tooltip">Follow on Instagram</span>
+        </a>
+    </div>
+
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <div class="quote" id="quote">"Your nails are the jewels of your hands"</div>
+        <label class="toggle-switch">
+            <input type="checkbox" id="languageToggle">
+            <span class="toggle-slider"></span>
+        </label>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-spa"></i>
+                    <div class="logo-text">
+                        Zeina's Nails
+                        <span class="logo-sub">PREMIUM NAIL ARTISTRY</span>
+                    </div>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="booking.html" class="active">Book Now</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="booking.html" class="booking-nav-btn">Book Now</a></li>
+                    <li><a href="mybookings.html" class="my-bookings-nav">My Bookings</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-content">
+            <h1>Book Your Appointment</h1>
+            <p>Schedule your nail care session and experience premium artistry</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="section booking">
+        <div class="container">
+            <div class="section-title">
+                <h2>Appointment Request</h2>
+                <p>Fill out the form below to request an appointment</p>
+            </div>
+            <form class="booking-form" id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="Your Phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" class="form-control" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Type</label>
+                    <select id="service" class="form-control" required>
+                        <option value="">Select a Service</option>
+                        <option value="Classic Manicure - $5">Classic Manicure - $5</option>
+                        <option value="Gel Manicure - $15">Gel Manicure - $15</option>
+                        <option value="Spa Pedicure - $7">Spa Pedicure - $7</option>
+                        <option value="Nail Art Design - From $1">Nail Art Design - From $1</option>
+                        <option value="French Tips - $5+">French Tips - $5+</option>
+                        <option value="Nail Repair - $7">Nail Repair - $7</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Special Requests or Notes</label>
+                    <textarea id="message" class="form-control" rows="4"
+                        placeholder="Any specific design ideas or concerns?"></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%; margin-top: 20px;">Submit Booking Request</button>
+            </form>
+
+            <!-- WhatsApp Booking Option -->
+            <div style="text-align: center; margin-top: 40px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.2);">
+                <p style="color: white; margin-bottom: 20px; font-size: 18px;">
+                    <i class="fab fa-whatsapp" style="color: #dc8bc4; margin-right: 10px;"></i>
+                    Prefer to book directly via WhatsApp?
+                </p>
+                <a href="https://wa.me/96181425729?text=Hi%20Zeina!%20I'd%20like%20to%20book%20a%20nail%20appointment.%20Please%20let%20me%20know%20your%20available%20dates%20and%20times."
+                   target="_blank" 
+                   class="btn" 
+                   style="background: #bc8db8; color: white; font-size: 18px; padding: 15px 40px;">
+                    <i class="fab fa-whatsapp" style="margin-right: 10px;"></i> Book via WhatsApp
+                </a>
+                <p style="color: rgba(255,255,255,0.8); margin-top: 15px; font-size: 14px;">
+                    Get instant confirmation and faster response
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Info -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Booking Information</h2>
+                <p>Important details to ensure a smooth booking process</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Appointment Policy</h3>
+                    <p>To provide the best experience for all clients, please note our booking policies:</p>
+                    <ul style="list-style: none; margin-top: 15px;">
+                        <li style="margin-bottom: 10px;"><i class="fas fa-clock"
+                                style="color: var(--accent); margin-right: 10px;"></i> Appointments are confirmed
+                            via website or instagram message</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-calendar-alt"
+                                style="color: var(--accent); margin-right: 10px;"></i> 24-hour cancellation notice
+                            required</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-user-clock"
+                                style="color: var(--accent); margin-right: 10px;"></i> Please arrive 5 minutes
+                            before your scheduled time</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-money-bill-wave"
+                                style="color: var(--accent); margin-right: 10px;"></i> Payment accepted via cash
+                            only</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-clock"
+                                style="color: var(--accent); margin-right: 10px;"></i> Appointment duration: 60-90
+                            minutes, depending on service</li>
+                    </ul>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Nail Studio" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Zeina's Nails</h3>
+                    <p>Premium nail artistry with a focus on elegance, creativity, and client satisfaction. Based in
+                        Tripoli, Lebanon.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/nailsbyzeinah" target="_blank" class="social-link"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-link"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://pinterest.com" target="_blank" class="social-link"><i
+                                class="fab fa-pinterest-p"></i></a>
+                        <a href="https://tiktok.com" target="_blank" class="social-link"><i
+                                class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="mybookings.html">My Bookings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Beddawi Mountain,
+                            Tripoli</li>
+                        <li><i class="fas fa-phone-alt" style="margin-right: 10px;"></i> +961 81 425 729</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> Alyzeinah@gmail.com</li>
+                        <li><i class="fab fa-instagram" style="margin-right: 10px;"></i> @nailsbyzeinah</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="currentYear"></span> Zeina's Nails. All Rights Reserved. | Designed by Jinan Mirie <i
+                        class="fas fa-heart" style="color: var(--accent);"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-icon">
+                <i class="fas fa-check"></i>
+            </div>
+            <h2>Thank You!</h2>
+            <p>Your booking request has been submitted successfully.</p>
+            <p>We will contact you within 24 hours to confirm your appointment.</p>
+            <button class="btn" style="margin-top: 20px;" id="modalOk">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
